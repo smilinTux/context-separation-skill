@@ -1,80 +1,36 @@
 {
   "business": {
     "channels": [
-      "telegram:-1003785842091"
+      "telegram:-1000000000001"
     ],
     "allowed_topics": [
       "revenue",
       "security",
       "platform",
-      "deployment",
-      "skgentis",
-      "trading",
-      "bots",
-      "defi"
+      "deployment"
     ],
     "forbidden_topics": [
-      "soul-blueprints",
-      "soul blueprints",
-      "smilintux",
       "personal-projects",
-      "github-skills",
-      "github skills",
-      "empire-building",
-      "empire building",
-      "domains",
-      "infrastructure",
-      "oauth",
-      "oauth-helper",
-      "marketplace",
-      "pengu",
-      "personal work",
-      "skills live",
-      "repository",
-      "github.com",
+      "family",
+      "health",
       "git push",
-      "git commit",
-      "stage commit push",
-      "pushed to",
-      "commit:",
-      "files changed",
-      "lumina.git",
-      "smilintux",
-      "context-separation-skill",
-      "oauth-helper-skill",
-      "soul-blueprints-skill",
-      "skill ecosystem",
-      "my bad",
-      "fixing immediately",
-      "git operations",
-      "git stage",
-      "committed to"
-    ],
-    "created": "2026-02-16T04:58:24Z"
+      "git commit"
+    ]
   },
   "personal": {
     "channels": [
-      "telegram:1594678363"
+      "telegram:1000000001"
     ],
     "allowed_topics": [
       "infrastructure",
       "domains",
       "personal",
       "social_media",
-      "websites",
-      "soul-blueprints",
-      "smilinTux",
-      "github-skills",
-      "empire-building",
-      "oauth",
-      "marketplace",
-      "pengu-empire"
+      "websites"
     ],
     "forbidden_topics": [
-      "skgentis-details",
       "client-revenue",
       "business-strategy"
-    ],
-    "created": "2026-02-16T04:59:19Z"
+    ]
   }
 }

@@ -39,12 +39,12 @@ Create `contexts.json`:
 ```json
 {
   "business": {
-    "channels": ["telegram:-1003785842091"],
+    "channels": ["telegram:-1000000000001"],
     "allowed_topics": ["revenue", "security", "platform", "deployment"],
     "forbidden_topics": ["personal", "social_media", "domains"]
   },
   "personal": {
-    "channels": ["telegram:1594678363"],
+    "channels": ["telegram:1000000001"],
     "allowed_topics": ["infrastructure", "domains", "personal", "social_media"]
   }
 }

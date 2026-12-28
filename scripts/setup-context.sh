@@ -8,7 +8,7 @@ ALLOWED_TOPICS="$3"
 
 if [ -z "$CONTEXT_NAME" ] || [ -z "$CHANNEL_ID" ] || [ -z "$ALLOWED_TOPICS" ]; then
     echo "Usage: $0 <context_name> <channel_id> <allowed_topics>"
-    echo "Example: $0 'business' 'telegram:-1003785842091' 'revenue,security,platform'"
+    echo "Example: $0 'business' 'telegram:-1000000000001' 'revenue,security,platform'"
     exit 1
 fi
 

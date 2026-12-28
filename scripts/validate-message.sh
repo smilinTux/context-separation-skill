@@ -7,7 +7,7 @@ CHANNEL="$2"
 
 if [ -z "$MESSAGE" ] || [ -z "$CHANNEL" ]; then
     echo "Usage: $0 \"<message>\" \"<channel_id>\""
-    echo "Example: $0 \"SKGentis update\" \"telegram:-1003785842091\""
+    echo "Example: $0 \"Business update\" \"telegram:-1000000000001\""
     exit 1
 fi
 

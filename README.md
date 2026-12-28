@@ -42,8 +42,8 @@ cd ~/clawd/skills/context-separation
 chmod +x scripts/*.sh
 
 # 1) define contexts (channel + the topics allowed there)
-./scripts/setup-context.sh "business" "telegram:-1003785842091" "revenue,security,platform"
-./scripts/setup-context.sh "personal" "telegram:1594678363"     "infrastructure,domains,social_media"
+./scripts/setup-context.sh "business" "telegram:-1000000000001" "revenue,security,platform"
+./scripts/setup-context.sh "personal" "telegram:1000000001"     "infrastructure,domains,social_media"
 
 # 2) check a draft by context name — before posting
 ./scripts/check-context.sh --message "Platform revenue up 15%"   --context business
@@ -52,7 +52,7 @@ chmod +x scripts/*.sh
 # ❌ CONTEXT VIOLATION: Personal request in business context
 
 # 3) or check by channel id (auto-resolves which context owns it)
-./scripts/validate-message.sh "SKGentis revenue update" "telegram:-1003785842091"
+./scripts/validate-message.sh "Business revenue update" "telegram:-1000000000001"
 
 # 4) review what's been tripping you up
 ./scripts/review-violations.sh
@@ -80,12 +80,12 @@ Add the pre-flight to your agent's routine by dropping one line in `HEARTBEAT.md
 ```json
 {
   "business": {
-    "channels": ["telegram:-1003785842091"],
+    "channels": ["telegram:-1000000000001"],
     "allowed_topics": ["revenue", "security", "platform", "deployment"],
     "forbidden_topics": ["personal", "social_media", "domains", "git push"]
   },
   "personal": {
-    "channels": ["telegram:1594678363"],
+    "channels": ["telegram:1000000001"],
     "allowed_topics": ["infrastructure", "domains", "personal", "social_media"]
   }
 }
