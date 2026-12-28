@@ -16,7 +16,7 @@ if [ ! -f "$RULES_FILE" ]; then
     cat > "$RULES_FILE" << 'EOF'
 # CONTEXT SEPARATION RULES
 
-## Business Context (SKGentis, Client Updates):
+## Business Context (Business, Client Updates):
 - Revenue generation, security, platform status
 - Agent workstream progress, deployment updates
 - Technical milestone reports
